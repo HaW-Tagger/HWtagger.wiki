@@ -36,7 +36,7 @@ Once you click the create button, things will start in the terminal and you’ll
 
 27986 imgs, ~44 min
 
-<img width="855" alt="Screenshot 2024-06-16 103331" src="https://github.com/HaW-Tagger/HWtagger/assets/50426885/4735ee47-460a-4265-b39d-30d393d02e2c">
+![img8](https://github.com/HaW-Tagger/HWtagger/assets/50426885/adddc6a2-bc11-491b-a9fe-12bd3994fd9d)
 
 *If you enable other options it’ll add more time, but the other model’s are more lightweight than the autotagger.
 * The tagging is +10x faster than the wd-14-tagger extension because we allow batching. Just looking at the Caformer tagger, Wd-14-tagger extension (batch 1) took 150 seconds to tag 100 images, while the HW tagger app (batch 8) took 16 seconds.
