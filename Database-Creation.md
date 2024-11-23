@@ -49,6 +49,7 @@ Completeness: will try to find if the image is finished:
 ### Object Detection
 
 We have YOLO detection implemented, but the entire logic behind the implementation is not entirely finished, so it detects properly and you can see the rectangles in the viewer, but this is useless for now.
+
 ### Post Tagging Process
 
 - MD5 renaming: it is useful to make easier data transfer when adding new images. 
