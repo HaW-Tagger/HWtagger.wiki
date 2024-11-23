@@ -1,4 +1,4 @@
-![[Pasted image 20241123001910.png]]
+[[Pasted image 20241123001910.png]]
 ## Typical workflow
 
 ### Database Creation
