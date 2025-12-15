@@ -29,8 +29,8 @@ This follows the parameter order in resources\parameters.py, the values are the 
 - favorite_tag_tree_path = resources/favourites.txt # str, dir location to store/load the favorites tags
 
 
-# tags below are parameters for the tagger models and I would keep most of the values as is, maybe edit the threshold if needed
-[Taggers]
+
+[Taggers] # tags below are parameters for the tagger models and I would keep most of the values as is, maybe edit the threshold if needed
 - automatic_tagger = SWINV2V3,WDEVA02LARGEV3
 - downsample_interpolation_method = bicubic
 - swinv2_folder = models\SwinV2\
@@ -56,8 +56,8 @@ This follows the parameter order in resources\parameters.py, the values are the 
 - wdeva02_large_threshold = 0.55
 
 
-# below are misc parameters used in different section of the app
-[Database]
+
+[Database] # below are misc parameters used in different section of the app
 - main_database_folder = database\
 - keep_token_tags_separator = |||    # str, string used as token separator when outputing tags as txt or json
 - remove_transparency_from_images = True # checkbox is linked, but value is not used
@@ -73,8 +73,8 @@ This follows the parameter order in resources\parameters.py, the values are the 
 - bucket_size = 1536
 - bucket_steps = 64
 
-# setting for the default behavior for the filter system
-[Filter]
+
+[Filter] # setting for the default behavior for the filter system
 - filter_remove_series = True
 - filter_remove_metadata = False
 - filter_remove_characters = False
@@ -82,8 +82,8 @@ This follows the parameter order in resources\parameters.py, the values are the 
 - highlight_missing_implied_tags = True
 
 
-# extra options for exporting, there's other presets in the UI, so you can change the values tied to the custom preset and other values are useful for when you're exporting database for checkpoint training/finetuning, not really useful for lora creations. 
-[Exporting]
+
+[Exporting] # extra options for exporting, there's other presets in the UI, so you can change the values tied to the custom preset and other values are useful for when you're exporting database for checkpoint training/finetuning, not really useful for lora creations. 
 - custom_export_height = 1024
 - custom_export_width = 1024
 - custom_export_bucket_steps = 64
