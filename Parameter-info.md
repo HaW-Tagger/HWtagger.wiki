@@ -4,8 +4,8 @@ I copy-pasted the config.ini contents and I added description that follows a # s
 This follows the parameter order in resources\parameters.py, the values are the default parameters
 
 [General]
-similarity_threshold = 0.7 # [0~1], used in image view, image similarity above this value is considered similar images.
-external_image_editor_path = "" # [str], store a path to a image editing/viewing .exe file, ex "C:\Program Files\...\Photoshop.exe" 
+- similarity_threshold = 0.7 # [0~1], used in image view, image similarity above this value is considered similar images.
+- external_image_editor_path = "" # [str], store a path to a image editing/viewing .exe file, ex "C:\Program Files\...\Photoshop.exe" 
 
 [Interface]
 font_name = Segoe Ui # any font name supported by pyside6
